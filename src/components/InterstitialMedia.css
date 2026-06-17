@@ -1,0 +1,39 @@
+.interstitial {
+  width: 100%;
+  height: 90vh;
+  display: flex;
+  overflow: hidden;
+}
+
+.interstitial.dual {
+  height: auto;
+  min-height: 100vh;
+}
+
+.interstitial-media {
+  flex: 1;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.parallax-img {
+  width: 100%;
+  height: 120%; /* Extra height for parallax */
+  object-fit: cover;
+  position: absolute;
+  top: -10%;
+  left: 0;
+  /* CSS-only pseudo-parallax using fixed attachment if desired, but here we just ensure cover */
+}
+
+@media (max-width: 768px) {
+  .interstitial.dual {
+    flex-direction: column;
+  }
+  
+  .interstitial.dual .interstitial-media {
+    height: 70vh;
+    width: 100%;
+  }
+}

@@ -1,0 +1,9 @@
+.liquid-ether-container {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  width: 100vw !important;
+  height: 100vh !important;
+  z-index: -10;
+  pointer-events: none;
+}

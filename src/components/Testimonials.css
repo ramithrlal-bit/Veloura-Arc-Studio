@@ -1,0 +1,133 @@
+.testimonials {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.testimonials-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.carousel-wrapper {
+  max-width: 1200px;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.carousel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 16px;
+}
+
+.carousel-controls {
+  display: flex;
+  gap: 16px;
+}
+
+.control-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  color: var(--color-chalk);
+}
+
+.control-btn:hover {
+  background-color: var(--color-chalk);
+  color: var(--color-void-black);
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  transition: opacity 0.4s ease;
+}
+
+.testimonials-grid.fade-in {
+  opacity: 1;
+}
+
+.testimonials-grid.fade-out {
+  opacity: 0;
+}
+
+.testimonial-card {
+  display: flex;
+  flex-direction: column;
+  padding: 32px;
+}
+
+.testimonial-quote {
+  color: var(--color-chalk);
+}
+
+.testimonial-author-block {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.author-img {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+  object-fit: cover;
+  filter: grayscale(100%); /* Make images achromatic */
+}
+
+.author-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.google-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 24px;
+  border: 1px solid var(--color-graphite);
+  border-radius: var(--radius-full);
+  align-self: flex-start;
+  transition: background-color 0.3s ease;
+}
+
+.google-rating:hover {
+  background-color: var(--color-carbon);
+}
+
+.stars {
+  display: flex;
+  gap: 4px;
+  color: var(--color-chalk); /* Make stars achromatic */
+}
+
+.rating-text {
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 992px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .carousel-wrapper {
+    min-height: 500px;
+  }
+  
+  .google-rating {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
